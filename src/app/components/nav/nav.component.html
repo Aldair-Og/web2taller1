@@ -1,0 +1,46 @@
+<nav style="background-color: #17174d; color: #cbd5e1;" class="border-b" n>
+  <div class="max-w-screen-xl mx-auto flex flex-wrap items-center justify-between px-4 py-4">
+    
+    
+    <a routerLink="/" class="flex items-center space-x-3 text-white">
+      <img src="https://cdn-icons-png.flaticon.com/512/679/679720.png" class="h-10 w-10" alt="Logo PC" />
+      <span class="self-center text-2xl font-bold">PCStore</span>
+    </a>
+
+    
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-[#cbd5e1] rounded-lg md:hidden hover:bg-[#004d59] focus:outline-none focus:ring-2 focus:ring-[#004d59]" aria-controls="navbar-default" aria-expanded="false">
+      <span class="sr-only">Abrir menú principal</span>
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+
+    
+    <div class="hidden w-full md:flex md:items-center md:w-auto" id="navbar-default">
+      <ul class="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 font-medium">
+        <li>
+          <a routerLink="/" class="block py-2 px-3 text-[#cbd5e1] hover:text-white md:p-0">Inicio</a>
+        </li>
+        <li>
+          <a routerLink="/productos" class="block py-2 px-3 text-[#cbd5e1] hover:text-white md:p-0">Productos</a>
+        </li>
+        <li>
+          <a routerLink="/nosotros" class="block py-2 px-3 text-[#cbd5e1] hover:text-white md:p-0">Nosotros</a>
+        </li>
+        <li>
+          <a routerLink="/contacto" class="block py-2 px-3 text-[#cbd5e1] hover:text-white md:p-0">Contacto</a>
+        </li>
+        <li>
+          <a routerLink="/suscripcion" class="block py-2 px-3 text-[#cbd5e1] hover:text-white md:p-0">Suscríbete</a>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="hidden md:flex">
+      <a routerLink="/productos" class="inline-block bg-[#004d59] text-[#cbd5e1] px-4 py-2 rounded-md hover:bg-[#003f47] transition font-semibold">
+        Comprar Ahora
+      </a>
+    </div>
+  </div>
+</nav>

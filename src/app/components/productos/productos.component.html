@@ -1,0 +1,36 @@
+<section class="w-full mx-auto grid grid-cols-1 fondo sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 mt-6">
+  <div *ngFor="let producto of productos"
+    class="bg-white shadow-md rounded-xl duration-500 hover:scale-105 hover:shadow-xl flex flex-col">
+    <img [src]="producto.imagenUrl" alt="{{ producto.descripcion }}" class="h-48 w-full object-cover rounded-t-xl" />
+    <div class="px-4 py-3 flex flex-col flex-grow">
+      <p class="text-gray-400 uppercase text-xs mb-1">{{ producto.marca || 'Marca' }}</p>
+      <h3 class="text-lg font-bold text-black truncate block capitalize mb-2 flex-grow"
+        title="{{ producto.descripcion }}">
+        {{ producto.descripcion }}
+      </h3>
+      <div class="flex items-center mb-4">
+        <p class="text-lg font-semibold text-black cursor-auto">${{ producto.precio }}</p>
+        <!-- Aquí puedes poner precio anterior si tienes -->
+        <!-- <del class="text-sm text-gray-600 ml-2">$199</del> -->
+      </div>
+      <div class="flex space-x-2 mt-auto">
+        <button class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700 flex-1"
+          [routerLink]="['/productos', producto.id]">
+          Editar
+        </button>
+        <button class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 flex-1"
+          (click)="eliminarProducto(producto.id)">
+          Eliminar
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="flex justify-between items-center mb-6">
+    <button
+      class="bg-green-600 hover:bg-green-700 text-white font-semibold px-5 py-3 rounded-md transition duration-200"
+      [routerLink]="['/productos/nuevo']">
+      Agregar Producto
+    </button>
+  </div>
+</section>
+<br>

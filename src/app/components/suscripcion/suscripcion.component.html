@@ -1,0 +1,59 @@
+<section class="min-h-screen relative font-sans">
+
+    <div class="fixed inset-0 -z-10 bg-cover bg-center"
+        style="background-image: url('https://img.freepik.com/psd-gratis/renderizacion-3d-ilustracion-sala-juegos_23-2151642712.jpg');">
+    </div>
+
+    <div class="mx-auto p-8 rounded-xl backdrop-blur-sm border-4 mt-20 w-full max-w-[500px]">
+
+        <div class="text-center mb-10">
+            <h2 class="glitch text-5xl font-extrabold mb-4" data-text="Suscríbete">
+                Suscríbete
+            </h2>
+            <p class="form-description">
+                Únete a nuestra comunidad y recibe noticias exclusivas.
+            </p>
+
+        </div>
+
+        <form #suscripcionForm="ngForm" (ngSubmit)="enviarSuscripcion(suscripcionForm)" class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <label class="block mb-1 font-medium text-base">Nombre</label>
+                    <input type="text" name="nombre" [(ngModel)]="nombre" required placeholder="Tu nombre"
+                        class="w-full px-3 py-2 rounded-sm focus:outline-none focus:ring-2 transition text-sm" />
+                </div>
+
+                <div>
+                    <label class="block mb-1 font-medium text-base">Apellido</label>
+                    <input type="text" name="apellido" [(ngModel)]="apellido" required placeholder="Tu apellido"
+                        class="w-full px-3 py-2 rounded-sm focus:outline-none focus:ring-2 transition text-sm" />
+                </div>
+            </div>
+
+            <div>
+                <label class="block mb-1 font-medium text-base">Teléfono</label>
+                <input type="tel" name="telefono" [(ngModel)]="telefono" required placeholder="Tu teléfono"
+                    class="w-full px-3 py-2 rounded-sm focus:outline-none focus:ring-2 transition text-sm" />
+            </div>
+
+            <div>
+                <label class="block mb-1 font-medium text-base">Dirección</label>
+                <input type="text" name="direccion" [(ngModel)]="direccion" required placeholder="Tu dirección"
+                    class="w-full px-3 py-2 rounded-sm focus:outline-none focus:ring-2 transition text-sm" />
+            </div>
+
+            <div>
+                <label class="block mb-1 font-medium text-base">Edad</label>
+                <input type="number" name="edad" [(ngModel)]="edad" required min="0" placeholder="Tu edad"
+                    class="w-full px-3 py-2 rounded-sm focus:outline-none focus:ring-2 transition text-sm" />
+            </div>
+
+            <button type="submit"
+                class="btn-rgb w-full px-5 py-2 text-base font-extrabold rounded-sm hover:brightness-110 transition">
+                🚀 Unirme
+            </button>
+        </form>
+    </div>
+
+</section>
